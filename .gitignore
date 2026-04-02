@@ -44,13 +44,10 @@ pip-wheel-metadata/
 .mypy_cache/
 
 # Environment / secrets
-.env
-.env.local
 .env.*.local
 secrets.env
 
 # IDEs / editors
-.vscode/
 .idea/
 *.iml
 *.sublime-project
@@ -64,3 +61,7 @@ secrets.env
 # Misc
 *.zip
 *.tar.gz
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
